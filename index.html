@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My GitHub Pages App</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyApplication</h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+                <button id="themeToggle" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+
+                <h1>Welcome to My Application</h1>
+
+                <p>
+                    Built using HTML, CSS and JavaScript.
+                    Published using GitHub Pages.
+                </p>
+
+                <button id="startButton">
+                    Get Started
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About This Project</h2>
+
+            <p>
+                This is a responsive web application hosted
+                directly from a GitHub repository using
+                GitHub Pages.
+            </p>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+
+            <p>Welcome to our application.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © <span id="year"></span> MyApplication.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
